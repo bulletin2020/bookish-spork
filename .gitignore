@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+## API KEYS AND PW AND SSN
+secrets
+
+# ignore all csv file
+*.csv
